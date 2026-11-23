@@ -80,6 +80,7 @@ pub(crate) fn uses_adaptive_thinking(model: &str) -> bool {
         "mythos-5",
         "mythos-preview",
         "sonnet-5",
+        "opus-5",
         "opus-4-8",
         "opus-4-7",
         "opus-4-6",

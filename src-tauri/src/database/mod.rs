@@ -353,7 +353,7 @@ mod permission_tests {
     fn database_init_restricts_db_file_to_0600_on_unix() {
         let _home = TempUserHome::new();
         let _db = Database::init().expect("Database::init");
-        let db_path = crate::config::get_app_config_dir().join("cc-switch.db");
+        let db_path = crate::config::get_app_config_dir().join("cc-gateway-pro.db");
         let mode = std::fs::metadata(&db_path)
             .expect("db metadata")
             .permissions()
@@ -361,7 +361,7 @@ mod permission_tests {
             & 0o777;
         assert_eq!(
             mode, 0o600,
-            "cc-switch.db contains credentials and must be 0600 on Unix, got {mode:o}"
+            "cc-gateway-pro.db contains credentials and must be 0600 on Unix, got {mode:o}"
         );
     }
 }
